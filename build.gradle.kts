@@ -73,7 +73,7 @@ publishing {
         create<MavenPublication>("axiom") {
             groupId = "de.steamwar"
             artifactId = "axiompaper"
-            version = "RELEASE"
+            version = "RELEASE1"
 
             artifact("libs/axiompaper.jar")
         }
