@@ -19,6 +19,9 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      - name: Check Axiom JAR
+        run: ls -l libs/axiompaper.jar
+
       - name: Setup JDK
         uses: actions/setup-java@v4
         with:
