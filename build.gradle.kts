@@ -6,7 +6,7 @@ plugins {
 publishing {
     publications {
 
-        create<MavenPublication>("spigot") {
+        create<MavenPublication>("spigot8") {
             groupId = "de.steamwar"
             artifactId = "spigot"
             version = "1.8"
@@ -14,7 +14,7 @@ publishing {
             artifact("libs/spigot-1.8.8.jar")
         }
 
-        create<MavenPublication>("spigot") {
+        create<MavenPublication>("spigot9") {
             groupId = "de.steamwar"
             artifactId = "spigot"
             version = "1.9"
@@ -22,7 +22,7 @@ publishing {
             artifact("libs/spigot-1.9.4.jar")
         }
 
-        create<MavenPublication>("spigot") {
+        create<MavenPublication>("spigot10") {
             groupId = "de.steamwar"
             artifactId = "spigot"
             version = "1.10"
@@ -30,7 +30,7 @@ publishing {
             artifact("libs/paper-1.10.2.jar")
         }
 
-        create<MavenPublication>("spigot") {
+        create<MavenPublication>("spigot12") {
             groupId = "de.steamwar"
             artifactId = "spigot"
             version = "1.12"
@@ -38,7 +38,7 @@ publishing {
             artifact("libs/paper-1.12.2.jar")
         }        
 
-        create<MavenPublication>("spigot") {
+        create<MavenPublication>("spigot15") {
             groupId = "de.steamwar"
             artifactId = "spigot"
             version = "1.15"
@@ -46,7 +46,7 @@ publishing {
             artifact("libs/paper-1.15.2.jar")
         }
 
-        create<MavenPublication>("spigot") {
+        create<MavenPublication>("spigot19") {
             groupId = "de.steamwar"
             artifactId = "spigot"
             version = "1.19"
@@ -54,7 +54,7 @@ publishing {
             artifact("libs/paper-1.19.3.jar")
         }
 
-        create<MavenPublication>("spigot") {
+        create<MavenPublication>("spigot20") {
             groupId = "de.steamwar"
             artifactId = "spigot"
             version = "1.20"
@@ -62,7 +62,7 @@ publishing {
             artifact("libs/paper-1.20.1.jar")
         }
 
-        create<MavenPublication>("spigot") {
+        create<MavenPublication>("spigot21") {
             groupId = "de.steamwar"
             artifactId = "spigot"
             version = "1.21.6"
@@ -78,14 +78,14 @@ publishing {
             artifact("libs/axiompaper.jar")
         }
 
-        create<MavenPublication>("fawe") {
+        create<MavenPublication>("fawe21") {
             groupId = "de.steamwar"
             artifactId = "fastasyncworldedit"
             version = "1.21"
 
             artifact("libs/fastasyncworldedit-1.21.6.jar")
         }
-        create<MavenPublication>("fawe") {
+        create<MavenPublication>("fawe18") {
             groupId = "de.steamwar"
             artifactId = "fastasyncworldedit"
             version = "1.18"
@@ -93,7 +93,7 @@ publishing {
             artifact("libs/fastasyncworldedit-1.19.3.jar")
         }
 
-        create<MavenPublication>("we") {
+        create<MavenPublication>("we12") {
             groupId = "de.steamwar"
             artifactId = "worldedit"
             version = "1.12"
@@ -101,7 +101,7 @@ publishing {
             artifact("libs/worldedit-1.12.2.jar")
         }
 
-                create<MavenPublication>("we") {
+                create<MavenPublication>("we15") {
             groupId = "de.steamwar"
             artifactId = "worldedit"
             version = "1.15"
