@@ -122,7 +122,7 @@ publishing {
     repositories {
         maven {
             name = "GitHubPackages"
-            url = uri("https://maven.pkg.github.com/Killerkuh/SWFAKE")
+            url = uri("https://maven.pkg.github.com/Killerkuh/SW-Dependencys")
 
             credentials {
                 username = System.getenv("GITHUB_ACTOR")
